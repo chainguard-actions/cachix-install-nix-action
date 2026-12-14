@@ -18,6 +18,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v31.11.5 | [`v31.11.5`](https://github.com/chainguard-actions/cachix-install-nix-action/tree/v31.11.5) | [`3dc140b`](https://github.com/cachix/install-nix-action/commit/3dc140bfc76c49fbd4dd958429132e3746bcb086) | [`HARDENING.md`](https://github.com/chainguard-actions/cachix-install-nix-action/blob/v31.11.5/HARDENING.md) |
 | v32.0.0 | [`v32.0.0`](https://github.com/chainguard-actions/cachix-install-nix-action/tree/v32.0.0) | [`bb0495a`](https://github.com/cachix/install-nix-action/commit/bb0495a1086c46893eee56f32fd192dfe4a15bb9) | [`HARDENING.md`](https://github.com/chainguard-actions/cachix-install-nix-action/blob/v32.0.0/HARDENING.md) |
 | v32.1.0 | [`v32.1.0`](https://github.com/chainguard-actions/cachix-install-nix-action/tree/v32.1.0) | [`382a9ed`](https://github.com/cachix/install-nix-action/commit/382a9ed9481c7c1f94f68b72ef105b3417c73877) | [`HARDENING.md`](https://github.com/chainguard-actions/cachix-install-nix-action/blob/v32.1.0/HARDENING.md) |
+| v32.1.1 | [`v32.1.1`](https://github.com/chainguard-actions/cachix-install-nix-action/tree/v32.1.1) | [`f0447bf`](https://github.com/cachix/install-nix-action/commit/f0447bf06aa65bf41cbcb8dc59be1676534b620c) | [`HARDENING.md`](https://github.com/chainguard-actions/cachix-install-nix-action/blob/v32.1.1/HARDENING.md) |
 
 ## Privacy
 
